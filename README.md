@@ -9,4 +9,5 @@ All Leetcode SQL Practise
 | [0584-find-customer-referee](https://github.com/Abhijeet-Salunke/SQL-Practise/tree/main/0584-find-customer-referee/) | Easy |
 | [0595-big-countries](https://github.com/Abhijeet-Salunke/SQL-Practise/tree/main/0595-big-countries/) | Easy |
 | [1148-article-views-i](https://github.com/Abhijeet-Salunke/SQL-Practise/tree/main/1148-article-views-i/) | Easy |
+| [1683-invalid-tweets](https://github.com/Abhijeet-Salunke/SQL-Practise/tree/main/1683-invalid-tweets/) | Easy |
 <!---LeetCode Topics End-->
